@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>لوحة المتابعة</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+<h2>لوحة المتابعة</h2>
+<form id="weightForm">
+  <input type="number" name="weight" placeholder="الوزن بالكيلو" required>
+  <input type="number" name="waist" placeholder="محيط الخصر">
+  <input type="number" name="chest" placeholder="محيط الصدر">
+  <input type="number" name="hips" placeholder="محيط الأرداف">
+  <input type="text" name="notes" placeholder="ملاحظات">
+  <input type="date" name="date" required>
+  <button type="submit">إضافة الوزن</button>
+</form>
+
+<canvas id="weightChart" width="400" height="200"></canvas>
+
+<script src="script.js"></script>
+</body>
+</html>
